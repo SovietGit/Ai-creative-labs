@@ -94,8 +94,8 @@
 ### Слепая оценка
 
 **Сравнительный лист изображений**
-|  | seed:101 | seed:102 | seed:103 | seed: 104 |
-|:---:|:---:|:---:|:---:|:---:|
+|  | seed:101 | seed:102 | seed:103 | seed: 104 | seed: 105 |
+|:---:|:---:|:---:|:---:|:---:|:---:|
 | SD Turbo | <img src="artifacts/v15/turbo_s101.jpg"/> | <img src="artifacts/v15/turbo_s102.jpg"/> | <img src="artifacts/v15/turbo_s103.jpg"/> | <img src="artifacts/v15/turbo_s104.jpg"/> | <img src="artifacts/v15/turbo_s105.jpg"/> |
 | aMUSEd | <img src="artifacts/v15/amused_s101.jpg"/> | <img src="artifacts/v15/amused_s102.jpg"/> | <img src="artifacts/v15/amused_s103.jpg"/> | <img src="artifacts/v15/amused_s104.jpg"/> | <img src="artifacts/v15/amused_s105.jpg"/> |
 
