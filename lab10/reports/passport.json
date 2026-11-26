@@ -1,0 +1,26 @@
+{
+    "date": "2026-11-17",
+    "environment": {
+        "colab": "2026.07",
+        "python": "3.13.16",
+        "processor": "графический процессор T4",
+        "packages": "torch, numpy, scipy, diffusers, transformers",
+        "educational library": "lab10_lib.py"
+    },
+    "versions": {
+        "torch": "2.14.1+cu130",
+        "diffusers": "0.32.2",
+        "transformers": "4.57.6"
+    },
+    "models": "SD Turbo & aMUSEd",
+    "configs": {
+        "SD Turbo": "1 шаг, guidance 0",
+        "aMUSEd": "12 шагов, guidance 10.0"
+    },
+    "seed": "101-105",
+    "streams": 4,
+    "licenses": {
+        "SD Turbo": "Stability AI Community License",
+        "aMUSEd": "OpenRAIL++"
+    }
+}

@@ -1,0 +1,28 @@
+# Журнал подготовки среды (Colab), выполнен 2026-11-17 18:10:30 UTC
+Установка библиотек
+```py
+!pip install "diffusers==0.32.2" "transformers<5"
+```
+Вывод: установленные библиотеки
+
+Загрузка скрипта из библиотеки университета: "lab10_lib.py".
+```py
+%%writefile lab10_lib.py (Код файла lab10_lib.py)
+```
+Вывод: Файл, загруженный в папку Colab
+
+Импорт установленных библиотеки и проверка версий
+```py
+import torch, diffusers, transformers
+print(torch.__version__, diffusers.__version__, transformers.__version__)
+```
+Вывод: 2.14.1+cu130 0.32.2 4.57.6
+
+Первый запуск и загрузка двух моделей
+```py
+import lab10_lib as L
+results = L.variant_summary(15, save_dir="v15")
+print(results)
+L.blind_sheets(15, "v15")
+```
+Вывод: Создание папки "v15" и загрузка в нее 15 изображений и 1 .json документа
