@@ -1,0 +1,21 @@
+{
+    "date": "2026-12-02",
+    "environment": {
+        "colab": "2026.07",
+        "python": "3.13.16",
+        "processor": "default ЦП",
+        "packages": "torch, numpy",
+        "educational library": "lab11_lib.py, lab07_lib.py.py"
+    },
+    "versions": {
+        "torch": "2.14.1+cpu",
+        "numpy": "2.4.6"
+    },
+    "dataset": "набор «диск с шумом» (гауссов шум σ = 0,05 на изображении)",
+    "configs": {
+        "A": "2e-4",
+        "B": "1e-3"
+    },
+    "seed": "101-105",
+    "streams": 4
+}

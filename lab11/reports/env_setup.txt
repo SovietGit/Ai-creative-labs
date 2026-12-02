@@ -1,0 +1,40 @@
+# Журнал подготовки среды (Colab), выполнен 2026-12-02 19:30:30 UTC
+Установка библиотек
+```py
+!pip -q install torch numpy
+```
+Вывод: установленные библиотеки
+
+Загрузка скрипта из библиотеки университета: "lab11_lib.py".
+```py
+%%writefile lab11_lib.py (Код файла lab11_lib.py)
+```
+Вывод: Файл, загруженный в папку Colab
+
+Загрузка скрипта из библиотеки университета: "lab07_lib.py".
+```py
+%%writefile lab07_lib.py (Код файла lab07_lib.py)
+```
+Вывод: Файл, загруженный в папку Colab
+
+Импорт установленных библиотеки и проверка версий
+```py
+import torch, os, numpy as np
+print("torch:", torch.__version__, "numpy:", np.__version__)
+print("CUDA:", torch.cuda.is_available(), "vCPU:", os.cpu_count())
+os.environ["LAB_THREADS"] = "4"
+```
+Вывод:  torch: 2.14.1+cpu numpy: 2.4.6
+        CUDA: False vCPU: 2
+
+Проверка варианта
+```py
+import lab11_lib as L11
+kind, a_cfg, b_cfg = L11.variant_settings(15)
+print("kind:", kind)
+print("A:", a_cfg)
+print("B:", b_cfg)
+```
+Вывод: kind: disc_noise
+A: {'z': 32, 'gw': 1.0, 'bn': True, 'lr_g': 0.0002, 'lr_d': 0.0002, 'beta1': 0.5, 'loss': 'nonsat', 'steps': 1500, 'batch': 64, 'n_critic': 1, 'smooth': 1.0, 'noise': 0.0, 'sn': False, 'gp': 10.0, 'drop': 0.0, 'n_train': 4096}
+B: {'z': 32, 'gw': 1.0, 'bn': True, 'lr_g': 0.001, 'lr_d': 0.001, 'beta1': 0.5, 'loss': 'nonsat', 'steps': 1500, 'batch': 64, 'n_critic': 1, 'smooth': 1.0, 'noise': 0.0, 'sn': False, 'gp': 10.0, 'drop': 0.0, 'n_train': 4096}

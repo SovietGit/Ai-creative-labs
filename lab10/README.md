@@ -42,7 +42,7 @@
 
 Перед выполнением основной работы подготовить среду выполнения
 
-[Журнал подготовки среды (Engee)](reports/env_setup.txt)
+[Журнал подготовки среды (Colab)](reports/env_setup.txt)
 
 ### Слепая оценка
 
@@ -190,3 +190,4 @@ aMUSEd-256 ближе к брифу (+3.64 пункта `clip_brief`), но од
 
 - [паспорт работы](reports/passport.json)
 - артефакты лежат в папке `artifacts/v15`
+- [notebook работы](src/ai_creative_lab10.ipynb) 
