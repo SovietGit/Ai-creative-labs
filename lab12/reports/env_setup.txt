@@ -1,0 +1,56 @@
+# Журнал подготовки среды (Colab), выполнен 2026-12-03 17:07:53 UTC
+Установка библиотек
+```py
+!pip -q install torch numpy
+```
+Вывод: установленные библиотеки
+
+Загрузка скрипта из библиотеки университета: "lab12_lib.py".
+```py
+%%writefile lab12_lib.py (Код файла lab12_lib.py)
+```
+Вывод: Файл, загруженный в папку Colab
+
+Загрузка скрипта из библиотеки университета: "lab07_lib.py".
+```py
+%%writefile lab07_lib.py (Код файла lab07_lib.py)
+```
+Вывод: Файл, загруженный в папку Colab
+
+Загрузка скрипта из библиотеки университета: "lab11_lib.py".
+```py
+%%writefile lab11_lib.py (Код файла lab11_lib.py)
+```
+Вывод: Файл, загруженный в папку Colab
+
+Импорт установленных библиотеки
+```py
+import os
+import sys
+sys.path.insert(0, "/content/content")             
+import torch, numpy as np, pandas as pd
+import lab07_lib as L07
+import lab11_lib as L11
+import lab12_lib as L12
+import matplotlib.pyplot as plt
+import torchvision.utils as vutils
+```
+Вывод: 200
+
+Проверка версий установленных библиотек
+```py
+print("torch:", torch.__version__, "numpy:", np.__version__)
+```
+
+Вывод: torch: 2.14.1+cpu numpy: 2.4.6
+
+Проверка варианта
+```py
+kind, a_cfg, b_cfg = L12.variant_settings(15)
+print("kind:", kind)
+print("A:", a_cfg)
+print("B:", b_cfg)
+```
+kind: disc_noise
+A: {'z': 32, 'gw': 1.0, 'bn': True, 'lr_g': 0.0002, 'lr_d': 0.002, 'beta1': 0.5, 'loss': 'sat', 'steps': 1000, 'batch': 64, 'n_critic': 1, 'smooth': 1.0, 'noise': 0.0, 'sn': False, 'gp': 10.0, 'drop': 0.0, 'n_train': 4096}
+B: {'z': 32, 'gw': 1.0, 'bn': True, 'lr_g': 0.0002, 'lr_d': 0.002, 'beta1': 0.5, 'loss': 'sat', 'steps': 1000, 'batch': 64, 'n_critic': 1, 'smooth': 1.0, 'noise': 0.0, 'sn': True, 'gp': 10.0, 'drop': 0.0, 'n_train': 4096}

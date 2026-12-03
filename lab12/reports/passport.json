@@ -1,0 +1,39 @@
+{
+    "date": "2026-12-03",
+    "environment": {
+        "colab": "2026.07",
+        "python": "3.13.16",
+        "processor": "default ЦП",
+        "packages": "torch, numpy",
+        "educational library": "lab12_lib.py, lab11_lib.py, lab07_lib.py.py"
+    },
+    "versions": {
+        "torch": "2.14.1+cpu",
+        "numpy": "2.4.6"
+    },
+    "set": "минимаксная (насыщающая) потеря генератора при сильном D",
+    "configs": {
+        "A": {
+            "set": "disc_noise (σ=0.05)",
+            "architecture": "Gen / Disc",
+            "G loss": "sat",
+            "lr_g / lr_d": "2e-4 / 2e-3",
+            "β1": 0.5,
+            "n_critic": 1,
+            "steps / package": "1000 / 64",
+            "sn": "False"
+        },
+        "B": {
+            "set": "disc_noise (σ=0.05)",
+            "architecture": "Gen / Disc",
+            "G loss": "sat",
+            "lr_g / lr_d": "2e-4 / 1e-3",
+            "β1": 0.5,
+            "n_critic": 2,
+            "steps / package": "1000 / 64",
+            "sn": "True"
+        }
+    },
+    "seed": "101-105",
+    "streams": 4
+}
