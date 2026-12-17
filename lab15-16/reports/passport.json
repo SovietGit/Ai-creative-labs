@@ -1,0 +1,38 @@
+{
+  "lab": "15-16",
+  "variant": 15,
+  "client": 3,
+  "client_name": "научная выставка",
+  "research_question": 3,
+  "style_image": {
+    "author": "Vincent van Gogh",
+    "title": "The Starry Night",
+    "year": 1889,
+    "source": "Wikimedia Commons",
+    "license": "Public Domain"
+  },
+  "generation": {
+    "model": "stabilityai/sd-turbo",
+    "revision": "b261bac6...",
+    "size": "512x512",
+    "steps": 1,
+    "guidance": 0,
+    "seeds": [101, 102, 103, 104, 105, 106],
+    "library": {"diffusers": "0.32.2", "torch": "2.4.1", "torchvision": "0.19.1"}
+  },
+  "stylization": {
+    "base": "lab14_lib",
+    "size": "192x192",
+    "style_layers": 5,
+    "iterations": 40,
+    "alpha_beta_series_A": 1e-2,
+    "alpha_beta_series_B": 1e-3
+  },
+  "postprocessing": {
+    "op": "unsharp_mask",
+    "amount": 1.0,
+    "sigma": 1.0,
+    "order": "after_stylization"
+  },
+  "marking": "Изображения созданы с применением ИИ (SD Turbo + перенос стиля); картина-стиль — общественное достояние."
+}

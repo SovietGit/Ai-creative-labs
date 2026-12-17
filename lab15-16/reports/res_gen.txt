@@ -1,0 +1,12 @@
+A 1 {'content_dist': 0.5506, 'style_dist': 0.5132, 'ssim': 0.8309, 'color_dist': 0.0488, 'seconds': 34.8, 'evals': 43, 'sha256': '2c975d4cb22867b2'}
+A 2 {'content_dist': 0.5613, 'style_dist': 0.5939, 'ssim': 0.7968, 'color_dist': 0.0757, 'seconds': 33.4, 'evals': 43, 'sha256': 'cd5a95ee82785ec5'}
+A 3 {'content_dist': 0.5729, 'style_dist': 0.5208, 'ssim': 0.8449, 'color_dist': 0.0663, 'seconds': 34.9, 'evals': 43, 'sha256': '52a10d4cdc7676da'}
+A 4 {'content_dist': 0.534, 'style_dist': 0.5561, 'ssim': 0.8216, 'color_dist': 0.0588, 'seconds': 32.9, 'evals': 43, 'sha256': 'd192fbdefacd2cec'}
+A 5 {'content_dist': 0.64, 'style_dist': 0.4998, 'ssim': 0.8136, 'color_dist': 0.0699, 'seconds': 33.0, 'evals': 43, 'sha256': 'dc31b149e13557df'}
+A 6 {'content_dist': 0.5647, 'style_dist': 0.6016, 'ssim': 0.8126, 'color_dist': 0.1011, 'seconds': 33.8, 'evals': 43, 'sha256': '89f6ae9f1d5efc64'}
+B 1 {'content_dist': 0.881, 'style_dist': 0.297, 'ssim': 0.71, 'color_dist': 0.0234, 'seconds': 33.1, 'evals': 43, 'sha256': 'd01b1a15e6bdc875'}
+B 2 {'content_dist': 0.9263, 'style_dist': 0.3022, 'ssim': 0.7158, 'color_dist': 0.0272, 'seconds': 34.6, 'evals': 43, 'sha256': '23da2c7f6d55bfa6'}
+B 3 {'content_dist': 0.9776, 'style_dist': 0.2533, 'ssim': 0.7784, 'color_dist': 0.0124, 'seconds': 32.9, 'evals': 43, 'sha256': '9a640709fdc92f81'}
+B 4 {'content_dist': 0.8347, 'style_dist': 0.2818, 'ssim': 0.7378, 'color_dist': 0.023, 'seconds': 34.9, 'evals': 44, 'sha256': '04feb00609267084'}
+B 5 {'content_dist': 0.9001, 'style_dist': 0.3092, 'ssim': 0.7744, 'color_dist': 0.0373, 'seconds': 33.0, 'evals': 43, 'sha256': 'ba5a9fd4cc81beed'}
+B 6 {'content_dist': 0.9402, 'style_dist': 0.2899, 'ssim': 0.7869, 'color_dist': 0.0603, 'seconds': 32.4, 'evals': 43, 'sha256': 'd528d2f74fb92957'}
