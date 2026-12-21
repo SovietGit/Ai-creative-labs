@@ -1,0 +1,16 @@
+{
+    "date": "2026-12-20",
+    "environment": {
+        "colab": "2026.07",
+        "python": "3.13.16",
+        "processor": "default ЦП",
+        "packages": "torch, pytorch-fid",
+        "educational library": "lab11_lib.py, lab07_lib.py.py, lab13_lib.py"
+    },
+    "signs": "Inception, pool3, 2048, resize_input=False, normalize_input=True",
+    "dataset": "disc_noise (набор 3), σ = 0,05",
+    "model": "base_3000",
+    "size chenges": "A: bilinear; B: nearest",
+    "seed": "101-105",
+    "streams": 4
+}

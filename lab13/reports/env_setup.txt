@@ -1,0 +1,35 @@
+# Журнал подготовки среды (Colab), выполнен 2026-12-20 21:30:30 UTC
+Установка библиотек
+```py
+!nvidia-smi
+!pip install -q pytorch-fid==0.3.0
+!pip install -q torch torchvision numpy matplotlib scipy
+```
+Вывод: установленные библиотеки
+
+Загрузка скрипта из библиотеки университета: "lab11_lib.py".
+```py
+%%writefile lab11_lib.py (Код файла lab11_lib.py)
+```
+Вывод: Файл, загруженный в папку Colab
+
+Загрузка скрипта из библиотеки университета: "lab07_lib.py".
+```py
+%%writefile lab07_lib.py (Код файла lab07_lib.py)
+```
+Вывод: Файл, загруженный в папку Colab
+
+Загрузка скрипта из библиотеки университета: "lab13_lib.py".
+```py
+%%writefile lab13_lib.py (Код файла lab13_lib.py)
+```
+Вывод: Файл, загруженный в папку Colab
+
+Импорт установленных библиотеки и проверка версий
+```py
+import torch, pytorch_fid
+print(torch.__version__, torch.cuda.is_available())
+print(pytorch_fid.__version__)
+```
+Вывод:  2.14.1+cpu False
+        0.3.0
