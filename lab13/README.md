@@ -151,8 +151,6 @@ FID монотонно убывает с ростом N: 237,22 → 221,90. Ра
 ## 9. Ссылки
 
 - [паспорт](reports/passport.json)
-- сгенерированные пулы: `artifacts/gen13_disc_noise.npz`
-- признаки Inception: `artifacts/feat13_disc_noise.npz`
 - [метрики](reports/res_var.txt)
 - [график FID от N](artifacts/fid_vs_n.png)
 - [32 реальных изображения](artifacts/samples_real.png)
